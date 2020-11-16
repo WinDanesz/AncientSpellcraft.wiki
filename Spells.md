@@ -1,0 +1,1 @@
+This page is a list of all the spells currently in Ancient Spellcraft, along with their descriptions and various statistics. Click on the links to the pages for each spell for more details.
