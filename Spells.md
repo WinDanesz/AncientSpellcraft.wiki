@@ -22,10 +22,10 @@ This page is a list of all the spells currently in Ancient Spellcraft, along wit
 
 | #   | Icon | Name                       | Tier       | Element    | Type       | Mana      | Continuous? | Wizards? | Dispensers? | Since |
 |-----|------|----------------------------|------------|------------|------------|-----------|-------------|----------|-------------|-------|
-| 1   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/candlelight.png) | [[Candlelight]] | Novice | Fire | Buff | 15  | No  | No | Yes | 1.1 |
-| 2   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/healing_heart.png) | [[Healing Heart]] | Novice | Healing | Projectile | 10 | No | No | Yes | 1.1 |
-| 3   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/projectile_ward.png) | [[Projectile Ward]] | Novice | Ancient | Buff | 35 | No | No | Yes | 1.1 |
-| 6   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/lava_vision.png) | [[Lava Vision]] | Apprentice | Fire | Buff | 30 | No | Yes | Yes | 1.1 |
+| -   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/candlelight.png) | [[Candlelight]] | Novice | Fire | Buff | 15  | No  | No | Yes | 1.1 |
+| -   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/healing_heart.png) | [[Healing Heart]] | Novice | Healing | Projectile | 10 | No | No | Yes | 1.1 |
+| -   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/projectile_ward.png) | [[Projectile Ward]] | Novice | Ancient | Buff | 35 | No | No | Yes | 1.1 |
+| -   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/lava_vision.png) | [[Lava Vision]] | Apprentice | Fire | Buff | 30 | No | Yes | Yes | 1.1 |
 | -   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/drought.png) | [[Drought]] | Apprentice | Fire | Utility | 30 | No | No | Yes | 1.0 |
 | -   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/pyrokinesis.png) | [[Pyrokinesis]] | Apprentice | Fire | Attack | 50 | Yes | No | No | 1.1 |
 | -   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/firewall.png) | [[Firewall]] | Apprentice | Fire | Alteration | 35 | No | No | No | 1.1 |
