@@ -22,4 +22,4 @@ This page is a list of all the spells currently in Ancient Spellcraft, along wit
 
 | #   | Icon | Name                       | Tier       | Element    | Type       | Mana      | Continuous? | Wizards? | Dispensers? | Metadata | Since |
 |-----|------|----------------------------|------------|------------|------------|-----------|-------------|----------|-------------|----------|-------|
-| 1   | ![](https://github.com/Electroblob77/Wizardry/blob/1.12.2/src/main/resources/assets/ebwizardry/textures/spells/magic_missile.png) | [[Magic Missile]]          | Novice     | Magic      | Projectile | 5         | No          | Yes      | Yes         | 1        | 1.0   |
+| 1   | ![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/candlelight.png) | [[Candlelight]]          | Novice     | Fire      | Buff | 15         | No          | Yes      | Yes         | 1        | 1.0   |
