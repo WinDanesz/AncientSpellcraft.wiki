@@ -17,7 +17,7 @@ _The Scribing Desk ingame_
 ## Obtaining
 A scribing desk can be crafted from any wooden slabs, a vanilla writable book, any wood blocks and glass bottle.
 
-[[wiki/images/recipes/crystal_block.png]]  
+[[wiki/images/recipes/scribing_desk.png]]  
 _The crafting recipe for the scribing desk_
 
 ## Usage
