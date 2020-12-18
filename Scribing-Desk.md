@@ -25,7 +25,7 @@ Researched [[Relics]] ([[Stone Tablets]] of various sizes) can be put into the t
 
 To research a relic, you must first study it at a [[Sphere of Cognizance]].
 
-[[wiki/images/scribing_desk_gui.png]]  
+[[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/scribing_desk_gui.png]]  
 _The Scribing Desk GUI_
 
 (1) The topleft slot accepts any researched relic (Stone Tablet). Researched tablets have the tooltip "Researched".<br>
