@@ -9,6 +9,7 @@
 | Block ID | `ancientspellcraft:scribing_desk` |
 | First appeared in | AS 1.1 |
 
+
 The Scribing Desk can be used to put the knowledge uncovered from arcane relics into some practical usage.
 
 [[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/screenshots/scribing_desk_ingame.png]]
