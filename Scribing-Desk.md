@@ -15,7 +15,7 @@ The Scribing Desk can be used to put the knowledge uncovered from arcane relics 
 _The Scribing Desk ingame_
 
 ## Obtaining
-A scribing desk can be crafted from any wooden slabs, a vanilla writable book, any wood blocks and glass bottle.
+A scribing desk can be crafted from any wooden slabs, a bookshelf, a vanilla writable book, any wood blocks and glass bottle.
 
 [[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/recipes/scribing_desk.png]]  
 _The crafting recipe for the scribing desk_
