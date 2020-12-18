@@ -4,4 +4,4 @@ Researched [[Relics]] ([[Stone Tablets]] of various sizes) can be put into the t
 
 To research a relic, you must first study it at a [[Sphere of Cognizance]].
 
-![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/bulwark.png)
+![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images_/main/scribing_desk_gui.png)
