@@ -28,10 +28,10 @@ To research a relic, you must first study it at a [[Sphere of Cognizance]].
 [[wiki/images/scribing_desk_gui.png]]  
 _The Scribing Desk GUI_
 
-(1) The topleft slot accepts any researched relic (Stone Tablet). Researched tablets have the tooltip "Researched".
-(2) Crystal slot for Electroblob's Wizardry magic crystals
-(3) Book slot for a vanilla empty book
-(4) (vanilla, black) Ink Slot
-(5) Spell component slots. These vary for each spell and revealed when a researched stone table was put into the Scribing Desk
-(6) The scribing button. Becomes available when all requirements are met to craft an Ancient spellbook 
+* (1) The topleft slot accepts any researched relic (Stone Tablet). Researched tablets have the tooltip "Researched".
+* (2) Crystal slot for Electroblob's Wizardry magic crystals
+* (3) Book slot for a vanilla empty book
+* (4) (vanilla, black) Ink Slot
+* (5) Spell component slots. These vary for each spell and revealed when a researched stone table was put into the Scribing Desk
+* (6) The scribing button. Becomes available when all requirements are met to craft an Ancient spellbook 
  
