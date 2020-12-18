@@ -1,1 +1,1 @@
-test
+Official Wiki for all information about Ancient Spellcraft
