@@ -12,6 +12,7 @@
 The Scribing Desk can be used to put the knowledge uncovered from arcane relics into some practical usage.
 
 [[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/screenshots/scribing_desk_ingame.png]]
+
 _The Scribing Desk ingame_
 
 ## Obtaining
