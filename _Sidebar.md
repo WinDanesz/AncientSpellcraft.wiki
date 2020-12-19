@@ -1,7 +1,7 @@
 [[[https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/ancientspellcraft_logo.png]]](https://github.com/Electroblob77/Wizardry/wiki)
 ### Content
 ![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/items/spell_book_ancient_spellcraft.png) [[Spells|Spells]]  
-  [[Scribing Desk|Scribing Desk]]  
+    [[Scribing Desk|Scribing Desk]]  
 ### External Links
 &#x2ba1;&nbsp; [Ancient Spellcraft](https://www.curseforge.com/minecraft/mc-mods/ancient-spellcraft)  
 &#x2ba1;&nbsp; [Electroblob's Wizardry](https://minecraft.curseforge.com/projects/electroblobs-wizardry)  
