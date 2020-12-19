@@ -1,4 +1,4 @@
-[[[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/textures/ancientspellcraft_logo.png]]](https://github.com/WinDanesz/AncientSpellcraft/wiki)
+[[[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/ancientspellcraft_logo.png]]](https://github.com/WinDanesz/AncientSpellcraft/wiki)
 ### Content
 ![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/items/spell_book_ancient_spellcraft.png) [[Spells|Spells]]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Scribing Desk|Scribing Desk]]  
