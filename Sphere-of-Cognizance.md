@@ -17,12 +17,12 @@ There is also a slight chance to discover the spell's name. The Sphere can be an
 
 [[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/screenshots/sphere_of_cognizance_ingame.png]]
 
-_The Sphereof Cognizance ingame_
+_The Sphere of Cognizance ingame_
 
 ## Obtaining
 
 [[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/recipes/sphere_of_cognizance.png]]  
-_The crafting recipe for the sphere_
+_The crafting recipe of the sphere_
 
 ## Usage
 The Sphere can study two kind of things: unknown Spell Books or [[Relics]] ([[Stone Tablets]] of various sizes).
