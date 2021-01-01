@@ -30,11 +30,11 @@ For Spell Books, the Sphere can reveal information about the spell, like the ele
 
 [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui.png]] <br>
 _The GUI of the sphere_<br>
-(1) Magic Crystal slot. Use regular [Magic Crystals](https://github.com/Electroblob77/Wizardry/wiki/Magic-Crystal) for this<br>
-(2) Research item slot. This can be an unknown spell book or ([[Stone Tablets]])<br>
-(3) Research progress bar. The research only progresses while the GUI is open <br>
-(4) Research button. Pressing the button consumes a crystal and begins the research. <br> Only enabled if there is something to research and Magic Crystal is available <br>
-(5) The text area of the research result. Usually a somewhat cryptic message about the spell's nature or the stone tablet.<br>
+**(1)** **Magic Crystal slot**. Use regular [Magic Crystals](https://github.com/Electroblob77/Wizardry/wiki/Magic-Crystal) for this<br>
+**(2)** **Research item slo**t. This can be an unknown spell book or ([[Stone Tablets]])<br>
+**(3)** **Research progress bar**. The research only progresses while the GUI is open <br>
+**(4)** **Research button**. Pressing the button consumes a crystal and begins the research. <br> Only enabled if there is something to research and Magic Crystal is available <br>
+**(5)** **The text area of the research result**. Usually a somewhat cryptic message about the spell's nature or the stone tablet.<br>
 <br><br>
 [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui_example.PNG]]
 
