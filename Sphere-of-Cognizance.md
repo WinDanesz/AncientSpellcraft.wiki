@@ -1,4 +1,4 @@
-| Scribing Desk | [[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/blocks/sphere_of_cognizance.png]] |
+| Scribing Desk | [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/blocks/sphere_cognizance.PNG]] |
 |---|---|
 | Craftable | Yes |
 | Stackable | Yes, 64 |
