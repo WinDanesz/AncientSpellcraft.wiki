@@ -21,9 +21,15 @@ _The Sphere of Cognizance ingame_
 
 ## Obtaining
 
-[[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/recipes/sphere_of_cognizance.png]]  
+[[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/recipes/sphere_of_cognizance.PNG]]  
 _The crafting recipe of the sphere_
 
 ## Usage
 The Sphere can study two kind of things: unknown Spell Books (of the main Electroblob's Wizardry mod or any addon) or [[Relics]] ([[Stone Tablets]] of various sizes).
-For Spell Books, the Sphere can reveal information about the spell, like the element of the spell, the type of the spell etc. This can be useful when you are attempting to cast an unknown spell, as the hints given by the Sphere can help casting it correctly. There is also a small chance to instantly identify the spell.
+For Spell Books, the Sphere can reveal information about the spell, like the element of the spell, the type of the spell etc. This can be useful when you are attempting to cast an unknown spell, as the hints given by the Sphere can help casting it correctly. There is also a small chance to instantly identify the spell. A spell can be researched as many times as you want, each time you'll receive a different result. Only unknown spells can be researched.
+
+[[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui.png]]  
+_The GUI of the sphere_
+
+[[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui_example.PNG]]
+_An example of a researched spell. You can research a spell as many times as you want_
