@@ -1,4 +1,4 @@
-| Scribing Desk | [[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/blocks/sphere_of_cognizance_block.png]] |
+| Scribing Desk | [[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/blocks/sphere_of_cognizance.png]] |
 |---|---|
 | Craftable | Yes |
 | Stackable | Yes, 64 |
@@ -15,7 +15,7 @@ By fuelling the process with raw magic crystals and concentrating their mind on 
 
 There is also a slight chance to discover the spell's name. The Sphere can be an useful addition to a wizard's arsenal of magical tools - and a mysterious, fancy decoration to a library of spells.
 
-[[https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/wiki/images/screenshots/sphere_of_cognizance_ingame.png]]
+[[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/screenshots/sphere_of_cognizance_ingame.PNG]]
 
 _The Sphere of Cognizance ingame_
 
