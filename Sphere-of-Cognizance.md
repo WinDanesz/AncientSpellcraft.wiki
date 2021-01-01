@@ -30,6 +30,11 @@ For Spell Books, the Sphere can reveal information about the spell, like the ele
 
 [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui.png]]  
 _The GUI of the sphere_
+(1) Magic Crystal slot. Use regular [Magic Crystals](https://github.com/Electroblob77/Wizardry/wiki/Magic-Crystal) for this
+(2)
+(3)
+(4)
+(5)
 
 
 [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui_example.PNG]]
