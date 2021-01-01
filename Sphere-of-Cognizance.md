@@ -34,4 +34,4 @@ _The GUI of the sphere_
 
 [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui_example.PNG]]
 
-_An example of a researched spell. You can research a spell as many times as you want_
+_An example of a researched spell. You can research a spell as many times as you want. This hint in the example means that the unknown spell book is a Healing element spell_
