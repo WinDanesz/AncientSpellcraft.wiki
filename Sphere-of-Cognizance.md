@@ -1,12 +1,12 @@
-| Scribing Desk | [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/blocks/sphere_cognizance.PNG]] |
+| Sphere of Cognizance | [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/blocks/sphere_cognizance.PNG]] |
 |---|---|
 | Craftable | Yes |
 | Stackable | Yes, 64 |
 | Creative Tab | Ancient Spellcraft |
-| Harvest Tool | todo |
-| Blast Resistance | todo |
+| Harvest Tool | Any / hand |
+| Blast Resistance | 1 |
 | Drops | Itself |
-| Block ID | `todo` |
+| Block ID | `ancientspellcraft:sphere_cognizance` |
 | First appeared in | AS 1.1 |
 
 
