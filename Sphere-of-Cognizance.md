@@ -31,5 +31,7 @@ For Spell Books, the Sphere can reveal information about the spell, like the ele
 [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui.png]]  
 _The GUI of the sphere_
 
+
 [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/sphere_of_cognizance_gui_example.PNG]]
+
 _An example of a researched spell. You can research a spell as many times as you want_
