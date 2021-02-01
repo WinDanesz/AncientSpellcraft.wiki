@@ -1,4 +1,4 @@
-| Magelight |![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/candlelight.png)|
+| Magelight |![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/magelight.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Ancient |
