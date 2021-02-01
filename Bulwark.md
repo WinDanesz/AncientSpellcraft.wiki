@@ -16,4 +16,4 @@ _Casts a protective ward on the caster which has a greater chance deflect both p
 While the effect of Bulwark is active and the player is holding a wand with enough mana, Bulwark has a chance to redirect approaching projectiles which would otherwise hit the caster. Redirecting a physical projectile consumes 10 mana, redirecting a magical projectile costs 20 mana.
 
 ## Trivia
-- Projectile Ward has ~60% chance to redirect an approaching projectile, but it usually can't redirect point-blank (very close and fast) projectiles because of technical reasons
+- Bulwark has ~60% chance to redirect an approaching projectile, but it usually can't redirect point-blank (very close and fast) projectiles because of technical reasons
