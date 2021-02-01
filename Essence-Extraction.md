@@ -23,11 +23,11 @@ An Imbuement Altar can be channeled with this spell, providing currently the onl
 ### Bookshelves
 Bookshelves can be extracted with Essence Extraction, yielding a Grand Magic Crystal.
 
-### Runestone Pedestals
-Runestone Pedestals can be extracted with Essence Extraction, yielding 3-6 elemental crystal shards of the Pedestal's element
+### [Runestone Pedestals](https://github.com/Electroblob77/Wizardry/wiki/Runestone-Pedestal)
+[Runestone Pedestals](https://github.com/Electroblob77/Wizardry/wiki/Runestone-Pedestal) can be extracted with Essence Extraction, yielding 3-6 elemental crystal shards of the Pedestal's element
 
-### Runestone Blocks
-Runestone Blocks can be extracted with Essence Extraction, yielding 1 elemental crystal shard of the Runestone's element
+### [Runestone Blocks](https://github.com/Electroblob77/Wizardry/wiki/Runestone-Pedestal)
+[Runestone Blocks](https://github.com/Electroblob77/Wizardry/wiki/Runestone-Pedestal) can be extracted with Essence Extraction, yielding 1 elemental crystal shard of the Runestone's element
 
 ## Trivia
-- Essence Extraction is the only way to acquire an Imbuement Altar in the inventory and freely place it, but it always takes two Imbuement Altars to make one
+- Essence Extraction is the only way to acquire an Imbuement Altar into the player inventory in survival and freely place it, but it always takes two Imbuement Altars to make one
