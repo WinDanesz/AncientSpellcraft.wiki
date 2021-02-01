@@ -16,4 +16,4 @@ _Conjures a flickering candlelight above the caster, providing a source of light
 Candlelight is a portable light source. It provides a status effect and while the effect is active, a small flame burns above the player, illuminating the blocks nearby.
 
 ## Trivia
-- Candlelight and Magelight are mutually exclusive, casting them at the same time always replaces the first effect
+- Candlelight and [[Magelight]] are mutually exclusive, casting them at the same time always replaces the first effect
