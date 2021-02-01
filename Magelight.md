@@ -13,7 +13,7 @@
 ## Description
 _Conjures a a ball of light above the caster, providing a source of light._
 
-Magelight is a portable light source. It provides a status effect and while the effect is active, a ball of light hovers above the player and follows it, illuminating the area near the player. The effect is stronger than Candlelight.
+Magelight is a portable light source. It provides a status effect and while the effect is active, a ball of light hovers above the player and follows it, illuminating the area near the player. The effect is stronger than [[Candlelight]].
 
 ## Trivia
-- Candlelight and Magelight are mutually exclusive, casting them at the same time always replaces the first effect
+- [[Candlelight]] and Magelight are mutually exclusive, casting them at the same time always replaces the first effect
