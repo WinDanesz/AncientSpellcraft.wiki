@@ -15,6 +15,8 @@ _Channel a magically potent object to drain the arcane essence out of it. Powerf
 
 Essence Extraction is an ancient technique which allows a wizard to drain the magical potency of a powerful object by channeling it.
 
+## Blocks which can be extracted
+
 ### Imbuement Altar
 An Imbuement Altar can be channeled with this spell, providing currently the only known method to destroy such objects. Channeling the altar requires an immense amount of mana and is a very unstable process, but if successful, it can charge up an Astral Diamond, resulting in a Charged Astral Diamond. **For this to work, the wizard must hold the Astral Diamond in their offhand while channeling.** The altar is destroyed in the process.
 
