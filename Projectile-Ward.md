@@ -1,4 +1,4 @@
-| Healing Heart |![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/projectile_ward.png)|
+| Projectile Ward |![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/projectile_ward.png)|
 |---|---|
 | Tier | Novice |
 | Element | Ancient |
@@ -7,7 +7,7 @@
 | Continuous | No |
 | Cast by wizards | No |
 | Cast by dispensers | No |
-| ID | `ancientspellcraft:projetile_ward` |
+| ID | `ancientspellcraft:projectile_ward` |
 | Metadata | * |
 | First appeared in | AS 1.1 |
 ## Description
