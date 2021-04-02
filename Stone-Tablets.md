@@ -10,7 +10,7 @@ Stone Tablets are relics of an ancient era. Stone Tablets can be studied at a Sp
 
 Stone Tablets can be found in four sizes - Small Stone Tablets, (normal) Stone Tablets, Large Stone Tablets, Grand Stone Tablets. The larger the Tablet is, the more powerful effect (or spell) it can contain.
 
-Stone Tablets must be researched first with the Sphere of Cognizance before they can reveal their secrets.
+**Stone Tablets must be researched first with the [[Sphere of Cognizance]] before they can reveal their secrets. They cannot be used before researching.**
 
 **There are four types of these stones: Spell, Enchantment, Power and Incantation.**
 
