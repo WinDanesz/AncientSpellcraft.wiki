@@ -1,4 +1,4 @@
-| Stone Tablets | [[https://github.com/WinDanesz/AncientSpellcraft/blob/master/wiki/images/items/stone_tablets.PNG]] |
+| Stone Tablets | [[https://github.com/WinDanesz/AncientSpellcraft/raw/master/src/main/resources/assets/ancientspellcraft/textures/items/stone_tablet.png]] |
 |---|---|
 | Craftable | No |
 | Stackable | No|
