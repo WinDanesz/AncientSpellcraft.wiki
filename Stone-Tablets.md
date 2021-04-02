@@ -20,7 +20,7 @@ Stone Tablets can only be found in chest loot in various Wizardry-related chests
 
 ## Usage
 ### Spell Stone Tablet
-Spell stone tablets contain a blueprint of an ancient spell. Before the spell could be used, you must write the spell book at the Scribing Desk by supplying all the required spell ingredients at the desk.
+Spell stone tablets contain a blueprint of an ancient spell. Before the spell could be used, you must write the spell book at the [[Scribing Desk]] by supplying all the required spell ingredients at the desk.
 
 ### Enchantment Stone Tablet
 Enchantment Stone Tablets can bear powerful enchantments. To release the enchantment of these tablets and enchant an item, hold the tablet in your main hand and the item to be enchanted in your offhand and right click the stone tablet for ~8 seconds to cast it.
