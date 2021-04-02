@@ -23,7 +23,7 @@ A scribing desk can be crafted from any wooden slabs, a bookshelf, a vanilla wri
 _The crafting recipe for the scribing desk_
 
 ## Usage
-Researched [[Relics]] ([[Stone Tablets]] of various sizes) can be put into the top left slot of the [[Scribing Desk]], **allowing to recreate Ancient spells**.
+Researched [[Relics]] ([[Stone Tablets]] of various sizes, **but only those which contain spells**) can be put into the top left slot of the [[Scribing Desk]], **allowing to recreate Ancient spells**.
 
 To research a relic, you must first study it at a [[Sphere of Cognizance]].
 
