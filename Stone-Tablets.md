@@ -8,7 +8,7 @@
 
 Stone Tablets are relics of an ancient era. Stone Tablets can be studied at a Sphere of Cognizance to learn about their secret. Some scholars say these tablets may contain information about spells of past civilizations.
 
-Stone Tablets can be found in four sizes - Small Stone Tablets, (normal) Stone Tablets, Large Stone Tablets, Grand Stone Tablets. The larger the Tablet is, the more powerful effect (or spell) it can contain.
+Stone Tablets can be found in four sizes - Small Stone Tablets, (normal) Stone Tablets, Large Stone Tablets, Grand Stone Tablets. The larger the Tablet is, the more powerful effect (or spell) it can contain. You won't know what type of a stone tablet is, until you research it with the Sphere of Cognizance.
 
 **Stone Tablets must be researched first with the [[Sphere of Cognizance]] before they can reveal their secrets. They cannot be used before researching.**
 
