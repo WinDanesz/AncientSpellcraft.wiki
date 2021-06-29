@@ -1,6 +1,6 @@
 | Healing Heart |![](https://raw.githubusercontent.com/WinDanesz/AncientSpellcraft/master/src/main/resources/assets/ancientspellcraft/textures/spells/essence_extraction.png)|
 |---|---|
-| Tier | Novice |
+| Tier | Advanced |
 | Element | Ancient |
 | Type | Alteration |
 | Mana Cost | 100 |
