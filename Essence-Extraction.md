@@ -26,8 +26,8 @@ Bookshelves can be extracted with Essence Extraction, yielding a Grand Magic Cry
 ### [Runestone Pedestals](https://github.com/Electroblob77/Wizardry/wiki/Runestone-Pedestal)
 [Runestone Pedestals](https://github.com/Electroblob77/Wizardry/wiki/Runestone-Pedestal) can be extracted with Essence Extraction, yielding 3-6 elemental crystal shards of the Pedestal's element.
 
-### [Runestone Blocks](https://github.com/Electroblob77/Wizardry/wiki/Runestone-Pedestal)
-[Runestone Blocks](https://github.com/Electroblob77/Wizardry/wiki/Runestone-Pedestal) can be extracted with Essence Extraction, yielding 1 elemental crystal shard of the Runestone's element.
+### [Runestone Blocks](https://github.com/Electroblob77/Wizardry/wiki/Runestone)
+[Runestone Blocks](https://github.com/Electroblob77/Wizardry/wiki/Runestone) can be extracted with Essence Extraction, yielding 1 elemental crystal shard of the Runestone's element.
 
 ## Trivia
 - Essence Extraction is the only way in survival mode that a player can acquire an Imbuement Altar that the player can freely place, but it requires two Charged Astral Diamonds (and other items) to craft one Imbuement Altar.
