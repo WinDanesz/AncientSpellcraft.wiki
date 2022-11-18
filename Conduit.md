@@ -1,4 +1,5 @@
-| Conduit |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:conduit.png)|
+A spell added by Ancient Spellcraft by Dan
+| Conduit |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/conduit.png)|
 |---|---|
 | Tier | Apprentice |
 | Element | None |
@@ -8,7 +9,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:conduit` |
-| Metadata | 79 |
-| First appeared in | AS 1.1 |
+| Metadata | 33 |
 ## Description
 _Allows transferring Mana between wands. Requires the target wand to be in the offhand._

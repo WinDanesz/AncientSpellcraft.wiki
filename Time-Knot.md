@@ -1,4 +1,5 @@
-| Time Knot |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:time_knot.png)|
+A spell added by Ancient Spellcraft by Dan
+| Time Knot |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/time_knot.png)|
 |---|---|
 | Tier | Master |
 | Element | Sorcery |
@@ -8,7 +9,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `ancientspellcraft:time_knot` |
-| Metadata | 102 |
-| First appeared in | AS 1.1 |
+| Metadata | 48 |
 ## Description
 _The end is the beginning and the beginning is the end_

@@ -1,4 +1,5 @@
-| Covenant |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:covenant.png)|
+A spell added by Ancient Spellcraft by Dan
+| Covenant |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/covenant.png)|
 |---|---|
 | Tier | Master |
 | Element | None |
@@ -8,7 +9,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `ancientspellcraft:covenant` |
-| Metadata | 50 |
-| First appeared in | AS 1.1 |
+| Metadata | 82 |
 ## Description
 _By calling upon the ancient pledge of the wizard order, you can request a wizard to help you in fighting the evil_

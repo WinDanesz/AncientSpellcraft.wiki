@@ -1,4 +1,5 @@
-| Crystal Mine |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:crystal_mine.png)|
+A spell added by Ancient Spellcraft by Dan
+| Crystal Mine |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/crystal_mine.png)|
 |---|---|
 | Tier | Apprentice |
 | Element | None |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:crystal_mine` |
-| Metadata | 18 |
-| First appeared in | AS 1.1 |
+| Metadata | 86 |
 ## Description
 _Conjure a Crystal Mine with the initial cast, detonate it with the second cast._

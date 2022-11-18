@@ -1,4 +1,5 @@
-| Curse Armor |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:curse_armor.png)|
+A spell added by Ancient Spellcraft by Dan
+| Curse Armor |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/curse_armor.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Necromancy |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:curse_armor` |
-| Metadata | 45 |
-| First appeared in | AS 1.1 |
+| Metadata | 14 |
 ## Description
 _Applies a random Curse to a piece of the target's armor._

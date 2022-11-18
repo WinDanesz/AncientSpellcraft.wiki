@@ -1,4 +1,5 @@
-| Words of Unbinding |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:words_of_unbinding.png)|
+A spell added by Ancient Spellcraft by Dan
+| Words of Unbinding |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/words_of_unbinding.png)|
 |---|---|
 | Tier | Advanced |
 | Element | None |
@@ -8,7 +9,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `ancientspellcraft:words_of_unbinding` |
-| Metadata | 12 |
-| First appeared in | AS 1.1 |
+| Metadata | 112 |
 ## Description
-_Removes a random wand upgrade from the wand which casts the spell. You can control which upgrade is being removed if you hold the upgrade's scroll in your offhand._
+_Removes a random wand upgrade from the wand which casts this spell. You can control which upgrade is being removed if you hold the upgrade's scroll in your offhand._

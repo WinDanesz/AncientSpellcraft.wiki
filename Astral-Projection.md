@@ -1,4 +1,5 @@
-| Astral Projection |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:astral_projection.png)|
+A spell added by Ancient Spellcraft by Dan
+| Astral Projection |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/astral_projection.png)|
 |---|---|
 | Tier | Advanced |
 | Element | None |
@@ -8,7 +9,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `ancientspellcraft:astral_projection` |
-| Metadata | 21 |
-| First appeared in | AS 1.1 |
+| Metadata | 113 |
 ## Description
 _Allows the caster's spirit to enter the astral dimension to scout the nearby area._

@@ -1,14 +1,14 @@
-| Bubble Head |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:bubble_head.png)|
+A spell added by Ancient Spellcraft by Dan
+| Bubble Head |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/bubble_head.png)|
 |---|---|
 | Tier | Novice |
 | Element | None |
 | Type | Buff |
 | Mana Cost | 30 |
 | Continuous | No |
-| Cast by wizards | Yes |
-| Cast by dispensers | Yes |
+| Cast by wizards | No |
+| Cast by dispensers | No |
 | ID | `ancientspellcraft:bubble_head` |
-| Metadata | 39 |
-| First appeared in | AS 1.1 |
+| Metadata | 80 |
 ## Description
 _Forms a water bubble around the caster's health while underwater, the bubble pops from any source damage_

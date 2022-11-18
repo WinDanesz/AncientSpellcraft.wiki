@@ -1,14 +1,14 @@
-| Lava Vision |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:lava_vision.png)|
+A spell added by Ancient Spellcraft by Dan
+| Lava Vision |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/lava_vision.png)|
 |---|---|
 | Tier | Apprentice |
 | Element | Fire |
 | Type | Buff |
 | Mana Cost | 30 |
 | Continuous | No |
-| Cast by wizards | Yes |
-| Cast by dispensers | Yes |
+| Cast by wizards | No |
+| Cast by dispensers | No |
 | ID | `ancientspellcraft:lava_vision` |
-| Metadata | 72 |
-| First appeared in | AS 1.1 |
+| Metadata | 25 |
 ## Description
 _Allows the caster to see through lava clearly._

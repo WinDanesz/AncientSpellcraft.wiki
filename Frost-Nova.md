@@ -1,4 +1,5 @@
-| Frost Nova |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:frost_nova.png)|
+A spell added by Ancient Spellcraft by Dan
+| Frost Nova |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/frost_nova.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Ice |
@@ -8,7 +9,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `ancientspellcraft:frost_nova` |
-| Metadata | 31 |
-| First appeared in | AS 1.1 |
+| Metadata | 73 |
 ## Description
 _Releases a ring of ice shards after two seconds of channeling_

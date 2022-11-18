@@ -1,4 +1,5 @@
-| Magma Shell |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:magma_shell.png)|
+A spell added by Ancient Spellcraft by Dan
+| Magma Shell |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/magma_shell.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Fire |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | No |
 | ID | `ancientspellcraft:magma_shell` |
-| Metadata | 115 |
-| First appeared in | AS 1.1 |
+| Metadata | 127 |
 ## Description
 _Raises a protective sphere of magma blocks around the caster. The magma disappears over time._

@@ -1,4 +1,5 @@
-| Suppression |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:suppression.png)|
+A spell added by Ancient Spellcraft by Dan
+| Suppression |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/suppression.png)|
 |---|---|
 | Tier | Master |
 | Element | None |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:suppression` |
-| Metadata | 61 |
-| First appeared in | AS 1.1 |
+| Metadata | 91 |
 ## Description
 _Temporarily weakens the magical abilities of the target_

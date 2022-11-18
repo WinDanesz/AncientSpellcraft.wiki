@@ -1,4 +1,5 @@
-| Summon Fire Ant |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:summon_fire_ant.png)|
+A spell added by Ancient Spellcraft by Dan
+| Summon Fire Ant |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/summon_fire_ant.png)|
 |---|---|
 | Tier | Novice |
 | Element | Fire |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:summon_fire_ant` |
-| Metadata | 92 |
-| First appeared in | AS 1.1 |
+| Metadata | 128 |
 ## Description
 _Summons a Fire Ant to fight for you. The Fire Ant will disappear after 30 seconds or if it is killed._

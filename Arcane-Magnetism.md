@@ -1,4 +1,5 @@
-| Arcane Magnetism |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:arcane_magnetism.png)|
+A spell added by Ancient Spellcraft by Dan
+| Arcane Magnetism |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/arcane_magnetism.png)|
 |---|---|
 | Tier | Advanced |
 | Element | None |
@@ -8,7 +9,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:arcane_magnetism` |
-| Metadata | 15 |
-| First appeared in | AS 1.1 |
+| Metadata | 32 |
 ## Description
 _Pulls all nearby items towards the caster._

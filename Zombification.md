@@ -1,15 +1,15 @@
-| Zombification |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:zombification.png)|
+A spell added by Ancient Spellcraft by Dan
+| Zombification |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/zombification.png)|
 |---|---|
 | Tier | Apprentice |
 | Element | Necromancy |
 | Type | Alteration |
 | Mana Cost | 40 |
 | Continuous | No |
-| Cast by wizards | Yes |
+| Cast by wizards | No |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:zombification` |
-| Metadata | 89 |
-| First appeared in | AS 1.1 |
+| Metadata | 17 |
 ## Description
 _Turns the targeted Villager into a Zombie Villager.
 

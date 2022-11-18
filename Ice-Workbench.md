@@ -1,14 +1,14 @@
-| Ice Workbench |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:ice_workbench.png)|
+A spell added by Ancient Spellcraft by Dan
+| Ice Workbench |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/ice_workbench.png)|
 |---|---|
 | Tier | Apprentice |
 | Element | Ice |
 | Type | Utility |
 | Mana Cost | 50 |
 | Continuous | No |
-| Cast by wizards | Yes |
-| Cast by dispensers | Yes |
+| Cast by wizards | No |
+| Cast by dispensers | No |
 | ID | `ancientspellcraft:ice_workbench` |
-| Metadata | 69 |
-| First appeared in | AS 1.1 |
+| Metadata | 12 |
 ## Description
 _Creates an Ice Workbench_

@@ -1,15 +1,15 @@
-| Metamagic - Projectile |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:metamagic_projectile.png)|
+A spell added by Ancient Spellcraft by Dan
+| Metamagic - Projectile |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/metamagic_projectile.png)|
 |---|---|
 | Tier | Advanced |
 | Element | None |
 | Type | Alteration |
-| Mana Cost | 75 |
+| Mana Cost | 50 |
 | Continuous | No |
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `ancientspellcraft:metamagic_projectile` |
-| Metadata | 76 |
-| First appeared in | AS 1.1 |
+| Metadata | 102 |
 ## Description
 _Changes the shape of your next spell to a projectile form. 
-Not every spell can be casted as a projectile_
+(Not every spell can be casted as a projectile.)_

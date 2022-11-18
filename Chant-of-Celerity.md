@@ -1,4 +1,5 @@
-| Chant of Celerity |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:celerity.png)|
+A spell added by Ancient Spellcraft by Dan
+| Chant of Celerity |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/celerity.png)|
 |---|---|
 | Tier | Apprentice |
 | Element | Healing |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:celerity` |
-| Metadata | 22 |
-| First appeared in | AS 1.1 |
+| Metadata | 39 |
 ## Description
 _Grants the caster and all nearby allies increased movement speed for 45 seconds._

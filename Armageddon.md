@@ -1,4 +1,5 @@
-| Armageddon |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:armageddon.png)|
+A spell added by Ancient Spellcraft by Dan
+| Armageddon |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/armageddon.png)|
 |---|---|
 | Tier | Master |
 | Element | Fire |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:armageddon` |
-| Metadata | 6 |
-| First appeared in | AS 1.1 |
+| Metadata | 104 |
 ## Description
-_TODO_
+_Unleash the power of fire to destroy your enemies and the landscape around you._

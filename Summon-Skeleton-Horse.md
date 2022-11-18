@@ -1,4 +1,5 @@
-| Summon Skeleton Horse |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:summon_skeleton_horse.png)|
+A spell added by Ancient Spellcraft by Dan
+| Summon Skeleton Horse |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/summon_skeleton_horse.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Necromancy |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:summon_skeleton_horse` |
-| Metadata | 8 |
-| First appeared in | AS 1.1 |
+| Metadata | 88 |
 ## Description
 _Summons a tamed skeleton horse_

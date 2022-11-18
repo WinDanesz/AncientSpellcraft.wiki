@@ -1,4 +1,5 @@
-| Magma Strider |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:magma_strider.png)|
+A spell added by Ancient Spellcraft by Dan
+| Magma Strider |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/magma_strider.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Fire |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:magma_strider` |
-| Metadata | 54 |
-| First appeared in | AS 1.1 |
+| Metadata | 26 |
 ## Description
 _Increases the caster's movement speed inside lava._

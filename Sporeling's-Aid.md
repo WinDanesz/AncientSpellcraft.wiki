@@ -1,4 +1,5 @@
-| Sporeling's Aid |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:sporelings_aid.png)|
+A spell added by Ancient Spellcraft by Dan
+| Sporeling's Aid |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/sporelings_aid.png)|
 |---|---|
 | Tier | Apprentice |
 | Element | Earth |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:sporelings_aid` |
-| Metadata | 82 |
-| First appeared in | AS 1.1 |
+| Metadata | 122 |
 ## Description
-_Summons a combat mushroom you are pointing. The mushroom will disappear after 25 seconds._
+_Summons a combat mushroom where you are pointing. Sneak-casting summons a beneficial mushroom instead. The mushroom will disappear after 2 minutes._

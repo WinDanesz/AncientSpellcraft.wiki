@@ -1,4 +1,5 @@
-| Contingency - Death |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:contingency_death.png)|
+A spell added by Ancient Spellcraft by Dan
+| Contingency - Death |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/contingency_death.png)|
 |---|---|
 | Tier | Advanced |
 | Element | None |
@@ -8,7 +9,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `ancientspellcraft:contingency_death` |
-| Metadata | 49 |
-| First appeared in | AS 1.1 |
+| Metadata | 98 |
 ## Description
 _This Contingency spell causes your next spell to be released at death. Cast a spell after the Contingency to store it._

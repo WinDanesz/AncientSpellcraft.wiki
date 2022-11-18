@@ -1,4 +1,5 @@
-| Unholy Alliance |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:unholy_alliance.png)|
+A spell added by Ancient Spellcraft by Dan
+| Unholy Alliance |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/unholy_alliance.png)|
 |---|---|
 | Tier | Master |
 | Element | Necromancy |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:unholy_alliance` |
-| Metadata | 123 |
-| First appeared in | AS 1.1 |
+| Metadata | 20 |
 ## Description
 _Dominate over all the elements through the mystic art of Necromancy_

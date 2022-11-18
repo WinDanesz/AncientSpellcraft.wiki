@@ -1,4 +1,5 @@
-| Wild Sporeling |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:wild_sporeling.png)|
+A spell added by Ancient Spellcraft by Dan
+| Wild Sporeling |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/wild_sporeling.png)|
 |---|---|
 | Tier | Novice |
 | Element | Earth |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:wild_sporeling` |
-| Metadata | 124 |
-| First appeared in | AS 1.1 |
+| Metadata | 121 |
 ## Description
-_Summons a random, wild combat mushroom you are pointing. The mushroom will disappear after 25 seconds._
+_Summons a random, wild combat mushroom where you are pointing. The mushroom will disappear after 25 seconds._

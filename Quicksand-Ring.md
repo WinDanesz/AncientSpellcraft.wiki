@@ -1,14 +1,14 @@
-| Quicksand Ring |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:quicksand_ring.png)|
+A spell added by Ancient Spellcraft by Dan
+| Quicksand Ring |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/quicksand_ring.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Earth |
 | Type | Construct |
-| Mana Cost | 20 |
+| Mana Cost | 50 |
 | Continuous | No |
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:quicksand_ring` |
-| Metadata | 11 |
-| First appeared in | AS 1.1 |
+| Metadata | 119 |
 ## Description
-_Turns the land around the caster into quickand temporarily_
+_Temporarily turns the land around the caster into quicksand._

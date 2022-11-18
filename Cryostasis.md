@@ -1,4 +1,5 @@
-| Cryostasis |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:cryostasis.png)|
+A spell added by Ancient Spellcraft by Dan
+| Cryostasis |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/cryostasis.png)|
 |---|---|
 | Tier | Master |
 | Element | Ice |
@@ -6,9 +7,8 @@
 | Mana Cost | 80 |
 | Continuous | No |
 | Cast by wizards | Yes |
-| Cast by dispensers | Yes |
+| Cast by dispensers | No |
 | ID | `ancientspellcraft:cryostasis` |
-| Metadata | 17 |
-| First appeared in | AS 1.1 |
+| Metadata | 31 |
 ## Description
 _Encases the caster in a nigh impenetrable solid ice, rendering it unable to move. Regenerates live force during cryostasis._

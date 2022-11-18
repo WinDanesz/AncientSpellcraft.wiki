@@ -1,4 +1,5 @@
-| Conflagration |![](https://github.com/WinDanesz/AncientSpellcraft/blob/master/src/main/resources/assets/ancientspellcraft/textures/spells/ancientspellcraft:conflagration.png)|
+A spell added by Ancient Spellcraft by Dan
+| Conflagration |![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/conflagration.png)|
 |---|---|
 | Tier | Master |
 | Element | Fire |
@@ -8,7 +9,6 @@
 | Cast by wizards | Yes |
 | Cast by dispensers | Yes |
 | ID | `ancientspellcraft:conflagration` |
-| Metadata | 129 |
-| First appeared in | AS 1.1 |
+| Metadata | 71 |
 ## Description
 _Burn them all...!_
