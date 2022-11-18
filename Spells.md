@@ -20,7 +20,7 @@ This page is a list of all the spells currently in Ancient Spellcraft by Dan, al
 
 > Pro tip! Use shift + scroll wheel to see more columns.
 
-| #   | Icon | Name                       | Tier       | Element    | Type       | Mana      | Continuous? | Wizards? | Dispensers? |
+| #   | Icon | Name                       | Element    |  Tier      | Type       | Mana      | Continuous? | Wizards? | Dispensers? |
 |-----|------|----------------------------|------------|------------|------------|-----------|-------------|----------|-------------|
 | 1 | ![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/projectile_ward.png) | [[Projectile Ward]] | None | Novice | Buff | 30 | No | No | Yes|
 | 2 | ![](https://github.com/WinDanesz/AncientSpellcraft/blob/1.12.2/src/main/resources/assets/ancientspellcraft/textures/spells/eagle_eye.png) | [[Eagle Eye]] | None | Novice | Utility | 15 | No | No | No|
