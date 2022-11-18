@@ -9,7 +9,7 @@
 
 ~ The Wizard's Handbook
 
-Ancient Spellcraft by Dan currently adds (PLACEHOLDER) artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts#obtaining) you can find default artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
+Ancient Spellcraft by Dan currently adds **110** artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts#obtaining) you can find default artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
 
 ## List of Artefacts
 
