@@ -12,3 +12,5 @@ A spell added by Ancient Spellcraft by Dan
 | Metadata | 199 |
 ## Description
 _Dazzle both enemies and allies with your arcane power._
+
+This spell's only function is to spawn some particles.
